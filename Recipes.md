@@ -1,1 +1,1 @@
-# Spawn Eggs
+# [Spawn Eggs](https://github.com/MC-datapack/Timo/wiki/Recipes/Spawn_Eggs)
